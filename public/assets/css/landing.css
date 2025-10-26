@@ -24,14 +24,14 @@
 .circle-1 {
   top: -50px;
   right: 10%;
-  opacity: 0.3;
+  opacity: 1;
   animation: float 6s ease-in-out infinite;
 }
 
 .circle-2 {
   bottom: 100px;
   left: 5%;
-  opacity: 0.2;
+  opacity: 1;
   animation: float 8s ease-in-out infinite reverse;
 }
 
